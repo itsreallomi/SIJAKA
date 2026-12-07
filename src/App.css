@@ -6,10 +6,10 @@
   overflow-x: clip;
 }
 
-.platform-role-shell { min-height:inherit; --role-accent-soft:rgba(15,118,110,.1); }
-.platform-role-shell.role-community { --accent:#16805b; --accent-2:#0f6045; --gradient-primary:#16805b; --role-accent-soft:rgba(22,128,91,.1); --shadow-glow:0 3px 12px rgba(22,128,91,.16); }
-.platform-role-shell.role-admin { --accent:#2563a6; --accent-2:#1d4f85; --gradient-primary:#2563a6; --role-accent-soft:rgba(37,99,166,.1); --shadow-glow:0 3px 12px rgba(37,99,166,.16); }
-.platform-role-shell.role-user, .platform-role-shell.role-guest { --accent:#0f766e; --accent-2:#115e59; --gradient-primary:#0f766e; }
+.platform-role-shell { min-height:inherit; --role-accent-soft:rgba(250,204,21,.12); }
+.platform-role-shell.role-community { --accent:#eab308; --accent-2:#b7791f; --gradient-primary:#facc15; --role-accent-soft:rgba(250,204,21,.12); --shadow-glow:0 3px 12px rgba(250,204,21,.18); }
+.platform-role-shell.role-admin { --accent:#eab308; --accent-2:#171717; --gradient-primary:#facc15; --role-accent-soft:rgba(250,204,21,.12); --shadow-glow:0 3px 12px rgba(250,204,21,.18); }
+.platform-role-shell.role-user, .platform-role-shell.role-guest { --accent:#eab308; --accent-2:#b7791f; --gradient-primary:#facc15; }
 .app-loading {
   min-height: 100vh;
   min-height: 100dvh;
@@ -38,7 +38,7 @@
 .app-crash-logo { width:64px; height:64px; margin:0 auto 18px; border-radius:14px; object-fit:contain; }
 .app-crash-card h1 { margin:0 0 8px; font-size:clamp(20px,6vw,28px); }
 .app-crash-card p { margin:0 0 20px; color:var(--text-secondary); }
-.app-crash-card button { width:100%; min-height:48px; border:0; border-radius:12px; background:var(--gradient-primary); color:#fff; font-weight:800; cursor:pointer; }
+.app-crash-card button { width:100%; min-height:48px; border:0; border-radius:12px; background:var(--gradient-primary); color:#171717; font-weight:800; cursor:pointer; }
 
 .platform-status { position:fixed; top:0; left:50%; z-index:2000; width:min(calc(100% - 24px), 520px); padding:8px 14px; transform:translateX(-50%); border:1px solid rgba(245,158,11,.5); border-top:0; border-radius:0 0 10px 10px; background:#3a2505; color:#fde68a; font-size:12px; font-weight:700; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,.2); }
 .platform-status-error { top:42px; border-color:rgba(239,68,68,.55); background:#3b1111; color:#fecaca; }

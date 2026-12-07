@@ -53,11 +53,11 @@ button.dashboard-action-card { width:100%; font:inherit; text-align:left; cursor
 
 html[data-theme='dark'] .dashboard-hero,
 html[data-theme='dark'] .dashboard-action-card { background:#202629; border-color:#354044; }
-html[data-theme='dark'] .dashboard-hero { border-left-color:#70d1c5; }
+html[data-theme='dark'] .dashboard-hero { border-left-color:#facc15; }
 html[data-theme='dark'] .dashboard-hero::before { background:linear-gradient(105deg,#405052 0%,#273638 100%); opacity:.3; }
 html[data-theme='dark'] .dashboard-hero::after { border-left-color:rgba(141,225,214,.5); }
 html[data-theme='dark'] .dashboard-kicker,
-html[data-theme='dark'] .section-eyebrow { color:#70d1c5; }
+html[data-theme='dark'] .section-eyebrow { color:#facc15; }
 html[data-theme='dark'] .action-icon { background:#2b383b; border-color:#43575a; }
 html[data-theme='dark'] .yellow .action-icon { background:#39382b; border-color:#726b3b; }
 html[data-theme='dark'] .how-section::before { opacity:.28; }
